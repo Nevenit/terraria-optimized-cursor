@@ -1,0 +1,10 @@
+{
+  "id": "optimized-cursor",
+  "name": "Optimized Cursor",
+  "version": "1.0.0",
+  "framework_version": ">=0.2.0",
+  "author": "Nevenit",
+  "description": "Replaces the software cursor with the OS hardware cursor so it moves at your monitor's refresh rate instead of the game's FPS",
+  "entry_dll": "OptimizedCursor.dll",
+  "multiplayer": "client-only"
+}
